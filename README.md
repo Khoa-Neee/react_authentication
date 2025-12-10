@@ -246,8 +246,4 @@ httpClient.interceptors.response.use(
 
 ## 👨‍💻 Author
 
-Sinh viên năm 3 - Web Development Assignment
-
-## 📄 License
-
-MIT
+23122035 - Châu Văn Minh Khoa
